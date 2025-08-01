@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Techknow - Reviews</title>
+  <link rel="icon" href="https://i.ibb.co/sJ5p8mKw/Chat-GPT-Image-Jul-24-2025-10-42-17-PM.png" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-black text-white">
+
+ <!-- Sticky Wrapper -->
+  <div class="sticky top-0 z-50">
+    <!-- Top Bar -->
+    <div class="bg-black text-sm py-2 px-4 flex justify-end items-center space-x-4 fade-in">
+      <span>Email: <a href="mailto:techknow237@gmail.com" class="text-yellow-400 hover:underline">techknow237@gmail.com</a></span>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="bg-black py-4 px-6 flex justify-between items-center shadow-md fade-in">
+      <div class="text-2xl font-bold text-yellow-400 tracking-wide">
+        Techknow
+      </div>
+      <ul class="hidden md:flex space-x-8 text-sm font-medium">
+        <li><a href="index.html" class="hover:text-yellow-400 transition duration-300">Home</a></li>
+        <li><a href="about.html" class="hover:text-yellow-400 transition duration-300">About</a></li>
+        <li><a href="services.html" class="hover:text-yellow-400 transition duration-300">Services</a></li>
+        <li><a href="portfolio.html" class="hover:text-yellow-400 transition duration-300">Portfolio</a></li>
+        <li><a href="contact.html" class="hover:text-yellow-400 transition duration-300">Contact</a></li>
+		<li><a href="reviews.html" class="hover:text-yellow-400 transition duration-300">Reviews</a></li>
+      </ul>
+      <!-- Mobile Menu Button -->
+      <div class="md:hidden">
+        <button id="menuBtn" class="text-white focus:outline-none">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="fixed top-0 left-0 w-full h-full bg-black bg-opacity-95 flex-col space-y-6 text-center px-6 py-16 hidden z-50 slide-in">
+    <a href="index.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Home</a>
+    <a href="about.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">About</a>
+    <a href="services.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Services</a>
+    <a href="portfolio.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Portfolio</a>
+    <a href="contact.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Contact</a>
+	<a href="reviews.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Reviews</a>
+    <button id="closeMenu" class="mt-8 text-red-400 hover:text-red-600">Close Menu</button>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="relative h-screen overflow-hidden">
+    <img src="https://images.squarespace-cdn.com/content/v1/5c299b57e2ccd1899549dc84/1599243392643-2AWQX3P55I3GZ3N587L2/61c36e236bdcc77ab100077492bcea1b.gif" alt="Tech background gif" class="absolute top-0 left-0 w-full h-full object-cover z-0" />
+    <div class="relative z-10 flex flex-col items-center justify-center h-full text-center px-4 bg-black bg-opacity-60">
+      <h1 class="text-4xl md:text-6xl font-extrabold text-yellow-400 mb-4">Client Reviews</h1>
+      <p class="text-lg md:text-xl text-gray-200">What our users say about Techknow</p>
+    </div>
+  </section>
+
+  <!-- Review Form & List -->
+  <section class="py-16 text-white bg-black px-6 max-w-3xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-bold text-center text-yellow-400 mb-8">Leave a Review</h2>
+
+    <form id="reviewForm" class="space-y-6">
+      <input type="text" id="name" placeholder="Your Name" required
+        class="w-full p-3 rounded bg-gray-900 border border-yellow-500 text-white focus:outline-none focus:ring-2 focus:ring-yellow-400">
+      <textarea id="review" rows="4" placeholder="Your Review" required
+        class="w-full p-3 rounded bg-gray-900 border border-yellow-500 text-white focus:outline-none focus:ring-2 focus:ring-yellow-400"></textarea>
+      <button type="submit"
+        class="bg-yellow-500 text-black font-semibold py-3 px-6 rounded hover:bg-yellow-400 transition duration-300">
+        Submit Review
+      </button>
+    </form>
+
+    <div id="reviewsList" class="mt-12 space-y-6">
+      <!-- Reviews will be inserted here from Firebase -->
+    </div>
+  </section>
+  
+  <!-- WhatsApp Floating Button -->
+<a href="https://wa.me/+237680312275" target="_blank" class="fixed bottom-6 left-6 bg-green-500 text-white px-4 py-3 rounded-full shadow-lg text-sm hover:bg-green-600 z-50">
+  💬 Chat on WhatsApp
+</a>
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore-compat.js"></script>
+
+  <script>
+    const firebaseConfig = {
+      apiKey: "AIzaSyDAjQrKkHlF-k7aL2cRSUyAceF1nRAJU2U",
+      authDomain: "techknow237-278f9.firebaseapp.com",
+      projectId: "techknow237-278f9",
+      storageBucket: "techknow237-278f9.firebasestorage.app",
+      messagingSenderId: "605684059800",
+      appId: "1:605684059800:web:b00e830bf7d6f14dc7caed"
+    };
+
+    firebase.initializeApp(firebaseConfig);
+    const db = firebase.firestore();
+
+    const form = document.getElementById('reviewForm');
+    const reviewsList = document.getElementById('reviewsList');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const review = document.getElementById('review').value.trim();
+
+      if (name && review) {
+        await db.collection('reviews').add({ name, review, createdAt: new Date() });
+        form.reset();
+        loadReviews();
+      }
+    });
+
+    async function loadReviews() {
+      reviewsList.innerHTML = "";
+      const snapshot = await db.collection('reviews').orderBy("createdAt", "desc").get();
+      snapshot.forEach(doc => {
+        const data = doc.data();
+        const div = document.createElement('div');
+        div.className = "bg-gray-900 p-4 rounded border border-yellow-500";
+        div.innerHTML = `<p class="italic text-sm mb-2">"${data.review}"</p><p class="text-yellow-400 font-bold text-sm">- ${data.name}</p>`;
+        reviewsList.appendChild(div);
+      });
+    }
+
+    loadReviews();
+  </script>
+  
+   <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const closeMenu = document.getElementById('closeMenu');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.remove('hidden');
+      mobileMenu.classList.add('slide-in');
+    });
+
+    closeMenu.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+  </script>
+  
+  <!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/6884b466e7e6321928ba91e1/1j1361cuh';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+</body>
+</html>

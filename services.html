@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Services - TechKnow</title>
+  <link rel="icon" href="https://i.ibb.co/sJ5p8mKw/Chat-GPT-Image-Jul-24-2025-10-42-17-PM.png" type="image/png">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+   <!-- Include in <head> -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <style>
+    .hero-bg {
+      background: url('https://i.pinimg.com/originals/88/15/63/881563d6444b370fa4ceea0c3183bb4c.gif') no-repeat center center;
+      background-size: cover;
+    }
+  </style>
+</head>
+<body class="bg-black text-white font-sans">
+  <!-- Sticky Wrapper -->
+  <div class="sticky top-0 z-50">
+    <!-- Top Bar -->
+    <div class="bg-black text-sm py-2 px-4 flex justify-end items-center space-x-4 fade-in">
+      <span>Email: <a href="mailto:techknow237@gmail.com" class="text-yellow-400 hover:underline">techknow237@gmail.com</a></span>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="bg-black py-4 px-6 flex justify-between items-center shadow-md fade-in">
+      <div class="text-2xl font-bold text-yellow-400 tracking-wide">
+        Techknow
+      </div>
+      <ul class="hidden md:flex space-x-8 text-sm font-medium">
+        <li><a href="index.html" class="hover:text-yellow-400 transition duration-300">Home</a></li>
+        <li><a href="about.html" class="hover:text-yellow-400 transition duration-300">About</a></li>
+        <li><a href="services.html" class="hover:text-yellow-400 transition duration-300">Services</a></li>
+        <li><a href="portfolio.html" class="hover:text-yellow-400 transition duration-300">Portfolio</a></li>
+        <li><a href="contact.html" class="hover:text-yellow-400 transition duration-300">Contact</a></li>
+		<li><a href="reviews.html" class="hover:text-yellow-400 transition duration-300">Reviews</a></li>
+      </ul>
+      <!-- Mobile Menu Button -->
+      <div class="md:hidden">
+        <button id="menuBtn" class="text-white focus:outline-none">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="fixed top-0 left-0 w-full h-full bg-black bg-opacity-95 flex-col space-y-6 text-center px-6 py-16 hidden z-50 slide-in">
+    <a href="index.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Home</a>
+    <a href="about.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">About</a>
+    <a href="services.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Services</a>
+    <a href="portfolio.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Portfolio</a>
+    <a href="contact.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Contact</a>
+	<a href="reviews.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Reviews</a>
+    <button id="closeMenu" class="mt-8 text-red-400 hover:text-red-600">Close Menu</button>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-bg h-[80vh] flex items-center justify-center text-center px-4 relative">
+    <div class="bg-black bg-opacity-70 p-8 rounded-lg max-w-2xl">
+      <h1 class="text-4xl md:text-5xl font-bold text-yellow-400 mb-4">Our Digital Solutions</h1>
+      <p class="text-lg text-gray-200">Delivering scalable tech tools for modern businesses across Africa.</p>
+      <div class="text-yellow-400 text-lg typewriter-text" id="typewriterText"></div>
+    </div>
+  </section>
+  
+   <!-- Services Section -->
+  <section class="py-16 px-6 md:px-20 bg-[#111]">
+    <h2 class="text-3xl font-bold text-center text-yellow-400 mb-12" data-aos="fade-up">Our Services</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+      <!-- Service Card Template -->
+      <div class="bg-black rounded-lg shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="100" onclick="openModal('Website Development', 'We build responsive and elegant websites that perform.')">
+        <img src="https://stocksaim.com/wp-content/uploads/2024/02/Web-Development.jpg" class="w-full h-48 object-cover rounded-t-lg">
+        <div class="p-4">
+          <h3 class="text-xl font-bold mb-2">Website Development</h3>
+          <p class="text-sm">Crafting modern websites tailored for your brand.</p>
+        </div>
+      </div>
+
+      <div class="bg-black rounded-lg shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="100" onclick="openModal('Web Applications', 'Powerful, interactive web apps built with scalable tech.')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWyU7vbk68aYdxGOmf1IRMBPV473nwoaWR0Q&s" class="w-full h-48 object-cover rounded-t-lg">
+        <div class="p-4">
+          <h3 class="text-xl font-bold mb-2">Web Applications</h3>
+          <p class="text-sm">Dynamic and scalable applications to power your business.</p>
+        </div>
+      </div>
+
+      <div class="bg-black rounded-lg shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="100" onclick="openModal('Graphic Design', 'Visual designs that define your brand with creativity.')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3iX_sha6N6jQnZX6lPshiYnamgDqPK8r2-w&s" class="w-full h-48 object-cover rounded-t-lg">
+        <div class="p-4">
+          <h3 class="text-xl font-bold mb-2">Graphic Design</h3>
+          <p class="text-sm">Brand-focused designs for digital and print media.</p>
+        </div>
+      </div>
+
+      <div class="bg-black rounded-lg shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="100" onclick="openModal('Mobile Development', 'Custom Android and cross-platform apps that scale.')">
+        <img src="https://zonvoir.com/blog/wp-content/uploads/2018/12/mobile-apps.jpg" class="w-full h-48 object-cover rounded-t-lg">
+        <div class="p-4">
+          <h3 class="text-xl font-bold mb-2">Mobile Development</h3>
+          <p class="text-sm">Bringing your services to users’ pockets.</p>
+        </div>
+      </div>
+
+      <div class="bg-black rounded-lg shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="100" onclick="openModal('Video Editing', 'High-quality, story-driven video edits for your brand.')">
+        <img src="https://verbit.ai/wp-content/uploads/2023/12/an-impressive-looking-computer-1024x683.jpg" class="w-full h-48 object-cover rounded-t-lg">
+        <div class="p-4">
+          <h3 class="text-xl font-bold mb-2">Video Editing</h3>
+          <p class="text-sm">Professional edits for marketing, reels & more.</p>
+        </div>
+      </div>
+
+      <div class="bg-black rounded-lg shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="100" onclick="openModal('Tech Training', 'Equipping individuals with practical tech skills for today and tomorrow.')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7O4MKAr7Vo6MRGRLiZ8SVAaiw1GwjmDsuYA&s" class="w-full h-48 object-cover rounded-t-lg">
+        <div class="p-4">
+          <h3 class="text-xl font-bold mb-2">Tech Training</h3>
+          <p class="text-sm">Upskilling Africa’s youth and workforce in tech.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="modal" class="fixed inset-0 flex items-center justify-center hidden modal-bg z-50">
+    <div class="bg-black p-6 rounded-lg max-w-md mx-auto text-yellow-400 relative">
+      <button onclick="closeModal()" class="absolute top-2 right-4 text-white text-2xl">&times;</button>
+      <h3 id="modalTitle" class="text-2xl font-bold mb-2"></h3>
+      <p id="modalDescription" class="text-sm"></p>
+    </div>
+  </div>
+  
+  <!-- Why Choose Us Section -->
+<section class="py-20 px-6 md:px-20 bg-[#0d0d0d]" id="why-choose-us">
+  <h2 class="text-3xl font-bold text-center text-yellow-400 mb-12" data-aos="fade-up">Why Choose Us</h2>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 text-center text-white">
+    
+    <div class="p-6 rounded-lg bg-black hover:bg-gray-900 transition shadow-md" data-aos="fade-up" data-aos-delay="100">
+      <div class="text-yellow-400 text-4xl mb-3">⏳</div>
+      <h3 class="text-xl font-semibold mb-2">3+ Years Experience</h3>
+      <p class="text-sm">Proven expertise delivering quality digital solutions.</p>
+    </div>
+
+    <div class="p-6 rounded-lg bg-black hover:bg-gray-900 transition shadow-md" data-aos="fade-up" data-aos-delay="200">
+      <div class="text-yellow-400 text-4xl mb-3">🤝</div>
+      <h3 class="text-xl font-semibold mb-2">50+ Clients Served</h3>
+      <p class="text-sm">Trusted by individuals, startups, and businesses across Africa.</p>
+    </div>
+
+    <div class="p-6 rounded-lg bg-black hover:bg-gray-900 transition shadow-md" data-aos="fade-up" data-aos-delay="300">
+      <div class="text-yellow-400 text-4xl mb-3">🔐</div>
+      <h3 class="text-xl font-semibold mb-2">Scalable & Secure</h3>
+      <p class="text-sm">Built using modern, secure, and future-ready technologies.</p>
+    </div>
+
+    <div class="p-6 rounded-lg bg-black hover:bg-gray-900 transition shadow-md" data-aos="fade-up" data-aos-delay="400">
+      <div class="text-yellow-400 text-4xl mb-3">🎓</div>
+      <h3 class="text-xl font-semibold mb-2">Training & Support</h3>
+      <p class="text-sm">We empower you with hands-on tech training and guidance.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section 
+  class="relative py-20 text-center text-white" 
+  style="background: url('https://mir-s3-cdn-cf.behance.net/project_modules/source/ce060c25049465.5633e75ad0270.gif') center/cover no-repeat;"
+>
+  <div class="absolute inset-0 bg-black bg-opacity-70"></div>
+  <div class="relative z-10 px-6">
+    <h2 class="text-3xl md:text-4xl font-bold text-yellow-400 mb-4" data-aos="fade-up">
+      Ready to take your business to the next level?
+    </h2>
+    <p class="mb-6 text-lg" data-aos="fade-up" data-aos-delay="100">
+      Let TechKnow build your future with scalable, smart tech.
+    </p>
+    <a 
+      href="#contact" 
+      class="bg-yellow-400 text-black font-semibold px-6 py-3 rounded hover:bg-yellow-300 transition duration-300 inline-block"
+      data-aos="zoom-in" data-aos-delay="200"
+    >
+      Get in Touch
+    </a>
+  </div>
+</section>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/+237680312275" target="_blank" class="fixed bottom-6 left-6 bg-green-500 text-white px-4 py-3 rounded-full shadow-lg text-sm hover:bg-green-600 z-50">
+  💬 Chat on WhatsApp
+</a>
+
+<!-- Footer -->
+<footer class="bg-black text-gray-300 pt-12 pb-6">
+  <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 border-b border-gray-700 pb-8">
+    
+    <!-- Company Info -->
+    <div>
+      <h3 class="text-yellow-400 text-xl font-bold mb-4">TechKnow</h3>
+      <p class="text-sm">Innovative digital solutions built for the future.</p>
+      <div class="mt-4 text-sm">
+        <p><strong>Email:</strong> <a href="mailto:techknow237@gmail.com" class="text-yellow-400 hover:underline">techknow237@gmail.com</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/237680312275" target="_blank" class="text-yellow-400 hover:underline">+237 680 312 275</a></p>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h4 class="text-yellow-400 font-semibold mb-4">Quick Links</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="home.html" class="hover:text-yellow-400">Home</a></li>
+        <li><a href="about.html" class="hover:text-yellow-400">About</a></li>
+        <li><a href="services.html" class="hover:text-yellow-400">Solutions</a></li>
+        <li><a href="portfolio.html" class="hover:text-yellow-400">Portfolio</a></li>
+        <li><a href="contact.html" class="hover:text-yellow-400">Contact</a></li>
+		<li><a href="reviews.html" class="hover:text-yellow-400">Reviews</a></li>
+      </ul>
+    </div>
+
+    <!-- Social / CTA -->
+    <div>
+      <h4 class="text-yellow-400 font-semibold mb-4">Connect</h4>
+      <p class="text-sm mb-4">Follow us or reach out directly via WhatsApp.</p>
+      <div class="flex space-x-4 text-yellow-400 text-xl">
+        <a href="https://wa.me/237680312275" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="#" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="text-center text-xs text-gray-500 mt-8">
+    &copy; <span id="year"></span> TechKnow. All rights reserved.
+  </div>
+</footer>
+
+
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+
+  <!-- Scripts -->
+  <script>
+    const phrases = [
+      'const service = "Website Development";',
+      'let app = "Web Applications";',
+      'const design = "Graphic & Branding";',
+      'let skill = "Tech Training";'
+    ];
+    let i = 0, j = 0, currentPhrase = '', isDeleting = false;
+
+    function typeWriter() {
+      const el = document.getElementById('typewriterText');
+      if (i >= phrases.length) i = 0;
+      currentPhrase = phrases[i];
+      if (!isDeleting) {
+        j++;
+        el.textContent = currentPhrase.substring(0, j);
+        if (j === currentPhrase.length) {
+          isDeleting = true;
+          setTimeout(typeWriter, 1500);
+          return;
+        }
+      } else {
+        j--;
+        el.textContent = currentPhrase.substring(0, j);
+        if (j === 0) {
+          isDeleting = false;
+          i++;
+        }
+      }
+      setTimeout(typeWriter, isDeleting ? 50 : 100);
+    }
+    typeWriter();
+
+    function openModal(title, description) {
+      document.getElementById('modalTitle').textContent = title;
+      document.getElementById('modalDescription').textContent = description;
+      document.getElementById('modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('modal').classList.add('hidden');
+    }
+  </script>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const closeMenu = document.getElementById('closeMenu');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.remove('hidden');
+      mobileMenu.classList.add('slide-in');
+    });
+
+    closeMenu.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+  </script>
+  
+  <!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/6884b466e7e6321928ba91e1/1j1361cuh';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - TechKnow</title>
+  <link rel="icon" href="https://i.ibb.co/sJ5p8mKw/Chat-GPT-Image-Jul-24-2025-10-42-17-PM.png" type="image/png">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+   <!-- Include in <head> -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <style>
+    .hero-bg {
+      background: url('https://cdn.dribbble.com/userupload/21415830/file/original-2915c876f09eee0e87f2adb6fbc3aee7.gif') no-repeat center center;
+      background-size: cover;
+    }
+  </style>
+</head>
+<body class="bg-black text-white font-sans">
+  <!-- Sticky Wrapper -->
+  <div class="sticky top-0 z-50">
+    <!-- Top Bar -->
+    <div class="bg-black text-sm py-2 px-4 flex justify-end items-center space-x-4 fade-in">
+      <span>Email: <a href="mailto:techknow237@gmail.com" class="text-yellow-400 hover:underline">techknow237@gmail.com</a></span>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="bg-black py-4 px-6 flex justify-between items-center shadow-md fade-in">
+      <div class="text-2xl font-bold text-yellow-400 tracking-wide">
+        Techknow
+      </div>
+      <ul class="hidden md:flex space-x-8 text-sm font-medium">
+        <li><a href="index.html" class="hover:text-yellow-400 transition duration-300">Home</a></li>
+        <li><a href="about.html" class="hover:text-yellow-400 transition duration-300">About</a></li>
+        <li><a href="services.html" class="hover:text-yellow-400 transition duration-300">Services</a></li>
+        <li><a href="portfolio.html" class="hover:text-yellow-400 transition duration-300">Portfolio</a></li>
+        <li><a href="contact.html" class="hover:text-yellow-400 transition duration-300">Contact</a></li>
+		<li><a href="reviews.html" class="hover:text-yellow-400 transition duration-300">Reviews</a></li>
+      </ul>
+      <!-- Mobile Menu Button -->
+      <div class="md:hidden">
+        <button id="menuBtn" class="text-white focus:outline-none">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="fixed top-0 left-0 w-full h-full bg-black bg-opacity-95 flex-col space-y-6 text-center px-6 py-16 hidden z-50 slide-in">
+    <a href="index.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Home</a>
+    <a href="about.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">About</a>
+    <a href="services.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Services</a>
+    <a href="portfolio.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Portfolio</a>
+    <a href="contact.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Contact</a>
+	<a href="reviews.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Reviews</a>
+    <button id="closeMenu" class="mt-8 text-red-400 hover:text-red-600">Close Menu</button>
+  </div>
+
+  <!-- Contact Hero Section -->
+<section class="relative hero-bg h-screen w-full text-white flex items-center justify-center">
+ 
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black opacity-80"></div>
+
+  <!-- Content -->
+  <div class="relative z-10 text-center px-6 max-w-3xl">
+    <h1 class="text-4xl md:text-6xl font-bold text-yellow-400 mb-4 animate-fade-in">Get in Touch</h1>
+    <p class="text-lg md:text-xl text-gray-300 mb-4 animate-fade-in delay-200">Let’s build the future together.</p>
+    
+    <!-- Typewriter Effect -->
+    <div class="mt-4 text-md md:text-lg text-yellow-300 font-mono h-6">
+      <span id="typewriter"></span>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Form Section -->
+<section id="contact" class="bg-black py-20 px-6">
+  <div class="max-w-5xl mx-auto text-center mb-12">
+    <h2 class="text-3xl md:text-4xl font-bold text-yellow-400 mb-4">Send Us a Message</h2>
+    <p class="text-gray-300">Got a project in mind or just want to connect? Fill out the form below and we’ll get back to you shortly.</p>
+  </div>
+
+  <form action="https://formsubmit.co/techknow237@gmail.com" method="POST" class="max-w-4xl mx-auto bg-[#111] p-8 rounded-lg shadow-lg space-y-6 text-white">
+    <div class="grid md:grid-cols-2 gap-6">
+      <input type="text" name="name" required placeholder="Your Name" class="bg-gray-800 text-white p-4 rounded focus:outline-none focus:ring-2 focus:ring-yellow-400" />
+      <input type="email" name="email" required placeholder="Your Email" class="bg-gray-800 text-white p-4 rounded focus:outline-none focus:ring-2 focus:ring-yellow-400" />
+    </div>
+    <input type="text" name="subject" placeholder="Subject" class="w-full bg-gray-800 text-white p-4 rounded focus:outline-none focus:ring-2 focus:ring-yellow-400" />
+    <textarea name="message" rows="5" required placeholder="Your Message" class="w-full bg-gray-800 text-white p-4 rounded focus:outline-none focus:ring-2 focus:ring-yellow-400"></textarea>
+
+    <!-- Hidden input for redirect/thank-you -->
+    <input type="hidden" name="_next" value="https://techknow237.netlify.app/thank-you.html">
+
+    <button type="submit" class="bg-yellow-400 text-black font-semibold px-6 py-3 rounded hover:bg-yellow-300 transition duration-300">
+      Send Message
+    </button>
+  </form>
+</section>
+
+<!-- WhatsApp Contact -->
+<section class="bg-[#0e0e0e] text-white py-12 px-6">
+  <div class="max-w-4xl mx-auto text-center">
+    <h3 class="text-2xl md:text-3xl font-bold text-yellow-400 mb-4">Need Fast Support?</h3>
+    <p class="text-gray-300 mb-6">Message us directly on WhatsApp and get a quick response from our team.</p>
+    <a href="https://wa.me/237680312275" target="_blank" class="inline-block bg-green-500 hover:bg-green-400 text-white font-semibold py-3 px-6 rounded-lg shadow-lg transition duration-300">
+      💬 Chat on WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- Google Maps Embed -->
+<section class="w-full h-[400px]">
+  <iframe
+    class="w-full h-full grayscale-[60%] border-none"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3977.121836650773!2d9.240197074127784!3d4.951614296291871!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10613d1058ed5693%3A0xbbbdb6cc026ff75c!2sBamenda%2C%20Cameroon!5e0!3m2!1sen!2s!4v1699978749685!5m2!1sen!2s"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</section>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/+237680312275" target="_blank" class="fixed bottom-6 left-6 bg-green-500 text-white px-4 py-3 rounded-full shadow-lg text-sm hover:bg-green-600 z-50">
+  💬 Chat on WhatsApp
+</a>
+
+
+<!-- Footer -->
+<footer class="bg-black text-gray-300 pt-12 pb-6">
+  <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 border-b border-gray-700 pb-8">
+    
+    <!-- Company Info -->
+    <div>
+      <h3 class="text-yellow-400 text-xl font-bold mb-4">TechKnow</h3>
+      <p class="text-sm">Innovative digital solutions built for the future.</p>
+      <div class="mt-4 text-sm">
+        <p><strong>Email:</strong> <a href="mailto:techknow237@gmail.com" class="text-yellow-400 hover:underline">techknow237@gmail.com</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/237680312275" target="_blank" class="text-yellow-400 hover:underline">+237 680 312 275</a></p>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h4 class="text-yellow-400 font-semibold mb-4">Quick Links</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="home.html" class="hover:text-yellow-400">Home</a></li>
+        <li><a href="about.html" class="hover:text-yellow-400">About</a></li>
+        <li><a href="services.html" class="hover:text-yellow-400">Solutions</a></li>
+        <li><a href="portfolio.html" class="hover:text-yellow-400">Portfolio</a></li>
+        <li><a href="contact.html" class="hover:text-yellow-400">Contact</a></li>
+		<li><a href="reviews.html" class="hover:text-yellow-400">Reviews</a></li>
+      </ul>
+    </div>
+
+    <!-- Social / CTA -->
+    <div>
+      <h4 class="text-yellow-400 font-semibold mb-4">Connect</h4>
+      <p class="text-sm mb-4">Follow us or reach out directly via WhatsApp.</p>
+      <div class="flex space-x-4 text-yellow-400 text-xl">
+        <a href="https://wa.me/237680312275" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="#" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="text-center text-xs text-gray-500 mt-8">
+    &copy; <span id="year"></span> TechKnow. All rights reserved.
+  </div>
+</footer>
+
+<!-- Fade-in Animations -->
+<style>
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .animate-fade-in {
+    animation: fade-in 1s ease forwards;
+  }
+  .delay-200 {
+    animation-delay: 0.2s;
+  }
+</style>
+
+<!-- Typewriter Script -->
+<script>
+  const textArray = [
+    'const contact = "Let\'s innovate together";',
+    'let message = "Ready to transform your idea?";',
+    'TechKnow = "Empowering Africa through digital solutions";'
+  ];
+  let index = 0, charIndex = 0;
+  const typewriter = document.getElementById('typewriter');
+
+  function type() {
+    if (charIndex < textArray[index].length) {
+      typewriter.textContent += textArray[index].charAt(charIndex);
+      charIndex++;
+      setTimeout(type, 50);
+    } else {
+      setTimeout(() => {
+        typewriter.textContent = '';
+        charIndex = 0;
+        index = (index + 1) % textArray.length;
+        type();
+      }, 2000);
+    }
+  }
+
+  document.addEventListener("DOMContentLoaded", type);
+</script>
+
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const closeMenu = document.getElementById('closeMenu');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.remove('hidden');
+      mobileMenu.classList.add('slide-in');
+    });
+
+    closeMenu.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+  </script>
+  
+  <!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/6884b466e7e6321928ba91e1/1j1361cuh';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+</body>
+</html>

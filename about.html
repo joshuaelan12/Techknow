@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="About TechKnow - Empowering Africa with future-ready digital solutions. Learn more about our CEO, mission, and services.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | Techknow</title>
+  <link rel="icon" href="https://i.ibb.co/sJ5p8mKw/Chat-GPT-Image-Jul-24-2025-10-42-17-PM.png" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- Include in <head> -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <style>
+    .fade-in {
+      animation: fadeIn 1.5s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .slide-in {
+      animation: slideIn 0.5s ease-out forwards;
+    }
+
+    @keyframes slideIn {
+      from {
+        transform: translateX(100%);
+        opacity: 0;
+      }
+      to {
+        transform: translateX(0);
+        opacity: 1;
+      }
+    }
+
+    .typewriter-text {
+      font-family: monospace;
+      white-space: nowrap;
+      overflow: hidden;
+      border-right: .15em solid #FFD700;
+      width: 0;
+      animation: typing 4s steps(40, end) infinite, blink-caret .75s step-end infinite;
+    }
+
+    @keyframes typing {
+      0% { width: 0; }
+      50% { width: 100%; }
+      100% { width: 0; }
+    }
+
+    @keyframes blink-caret {
+      from, to { border-color: transparent; }
+      50% { border-color: #FFD700; }
+    }
+  </style>
+</head>
+<body class="bg-black text-white relative">
+  <!-- Sticky Wrapper -->
+  <div class="sticky top-0 z-50">
+    <!-- Top Bar -->
+    <div class="bg-black text-sm py-2 px-4 flex justify-end items-center space-x-4 fade-in">
+      <span>Email: <a href="mailto:techknow237@gmail.com" class="text-yellow-400 hover:underline">techknow237@gmail.com</a></span>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="bg-black py-4 px-6 flex justify-between items-center shadow-md fade-in">
+      <div class="text-2xl font-bold text-yellow-400 tracking-wide">
+        Techknow
+      </div>
+      <ul class="hidden md:flex space-x-8 text-sm font-medium">
+        <li><a href="index.html" class="hover:text-yellow-400 transition duration-300">Home</a></li>
+        <li><a href="about.html" class="hover:text-yellow-400 transition duration-300">About</a></li>
+        <li><a href="services.html" class="hover:text-yellow-400 transition duration-300">Services</a></li>
+        <li><a href="portfolio.html" class="hover:text-yellow-400 transition duration-300">Portfolio</a></li>
+        <li><a href="contact.html" class="hover:text-yellow-400 transition duration-300">Contact</a></li>
+		<li><a href="reviews.html" class="hover:text-yellow-400 transition duration-300">Reviews</a></li>
+      </ul>
+      <!-- Mobile Menu Button -->
+      <div class="md:hidden">
+        <button id="menuBtn" class="text-white focus:outline-none">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="fixed top-0 left-0 w-full h-full bg-black bg-opacity-95 flex-col space-y-6 text-center px-6 py-16 hidden z-50 slide-in">
+    <a href="index.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Home</a>
+    <a href="about.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">About</a>
+    <a href="services.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Services</a>
+    <a href="portfolio.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Portfolio</a>
+    <a href="contact.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Contact</a>
+	<a href="reviews.html" class="block text-lg text-white hover:text-yellow-400 mobile-link">Reviews</a>
+    <button id="closeMenu" class="mt-8 text-red-400 hover:text-red-600">Close Menu</button>
+  </div>
+<!-- About Hero Section -->
+<section class="relative h-[70vh] md:h-screen w-full flex items-center justify-center text-center overflow-hidden">
+
+  <!-- Background Animation -->
+  <div class="absolute inset-0">
+    <img src="https://i.giphy.com/26tn33aiTi1jkl6H6.webp" alt="Tech Background" class="w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-black opacity-90"></div>
+  </div>
+
+  <!-- Content -->
+  <div class="relative z-10 px-4 max-w-4xl text-yellow-400">
+    <h1 class="text-4xl md:text-6xl font-extrabold mb-3 animate-fade-in-up">About TechKnow</h1>
+    <p class="text-lg md:text-xl text-white mb-5 animate-fade-in-up delay-200">Empowering Africa with Future-Ready Digital Solutions</p>
+    <pre class="text-sm md:text-base text-white font-mono bg-black/50 p-4 rounded-md max-w-xl mx-auto animate-fade-in-up delay-400" id="typewriter"></pre>
+  </div>
+</section>
+
+<!-- Meet the CEO Section -->
+<section class="bg-black text-white py-16 px-6 md:px-20">
+  <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10 animate-fade-in-up">
+    
+    <!-- CEO Image -->
+    <div class="flex-shrink-0 w-full md:w-1/2">
+      <img src="https://i.ibb.co/QFcjCxzG/bg-1.png" alt="Engr. Joshua Elangwe" class="rounded-2xl w-full h-auto shadow-xl border-2 border-yellow-500">
+    </div>
+    
+    <!-- CEO Bio -->
+    <div class="w-full md:w-1/2 text-center md:text-left">
+      <h2 class="text-3xl md:text-4xl font-bold text-yellow-400 mb-4">Meet the CEO</h2>
+      <h3 class="text-2xl font-semibold mb-2">Engr. Joshua Elangwe</h3>
+      <p class="text-lg leading-relaxed text-gray-300">
+        Engr. Joshua Elangwe is a visionary digital solutions architect and the founder of TechKnow. 
+        With a mission to equip individuals and businesses with scalable digital tools, he leads a team 
+        dedicated to pushing the boundaries of innovation.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Mission & Vision Section -->
+<section class="relative bg-black text-white py-20 px-6 md:px-20 overflow-hidden">
+  <!-- Background Image -->
+  <div class="absolute inset-0 z-0">
+    <img src="https://wallpapers.com/images/featured/coding-background-9izlympnd0ovmpli.jpg" alt="Background" class="w-full h-full object-cover brightness-50" />
+    <div class="absolute inset-0 bg-black opacity-70"></div>
+  </div>
+
+  <!-- Content -->
+  <div class="relative z-10 max-w-5xl mx-auto text-center animate-fade-in-up">
+    <h2 class="text-4xl md:text-5xl font-bold text-yellow-400 mb-8">Our Mission & Vision</h2>
+    
+    <div class="text-gray-300 text-lg space-y-6">
+      <p>
+        <strong class="text-yellow-400">Mission:</strong> To empower individuals and businesses in Africa by providing innovative, scalable, and impactful digital solutions that drive growth and success.
+      </p>
+      <p>
+        <strong class="text-yellow-400">Vision:</strong> To become Africa’s leading tech powerhouse, transforming communities and industries through cutting-edge digital tools, creative solutions, and technical excellence.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- What We Do Section -->
+<section class="bg-black text-white py-20 px-6 md:px-20">
+  <div class="max-w-6xl mx-auto text-center animate-fade-in-up">
+    <h2 class="text-4xl md:text-5xl font-bold text-yellow-400 mb-12">What We Do</h2>
+    
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10">
+      
+      <!-- Service Item -->
+      <div class="bg-zinc-900 border border-yellow-500 rounded-xl p-6 shadow-lg hover:scale-105 transition-all duration-300">
+        <h3 class="text-xl font-semibold text-yellow-300 mb-2">Website Development</h3>
+        <p class="text-gray-300 text-sm">Custom, fast, and mobile-responsive websites tailored for businesses and individuals.</p>
+      </div>
+
+      <!-- Service Item -->
+      <div class="bg-zinc-900 border border-yellow-500 rounded-xl p-6 shadow-lg hover:scale-105 transition-all duration-300">
+        <h3 class="text-xl font-semibold text-yellow-300 mb-2">Web Applications</h3>
+        <p class="text-gray-300 text-sm">Dynamic, scalable apps built for performance, automation, and user engagement.</p>
+      </div>
+
+      <!-- Service Item -->
+      <div class="bg-zinc-900 border border-yellow-500 rounded-xl p-6 shadow-lg hover:scale-105 transition-all duration-300">
+        <h3 class="text-xl font-semibold text-yellow-300 mb-2">Graphic Design</h3>
+        <p class="text-gray-300 text-sm">Creative branding, logo design, posters, and visual content that stands out.</p>
+      </div>
+
+      <!-- Service Item -->
+      <div class="bg-zinc-900 border border-yellow-500 rounded-xl p-6 shadow-lg hover:scale-105 transition-all duration-300">
+        <h3 class="text-xl font-semibold text-yellow-300 mb-2">Mobile App Development</h3>
+        <p class="text-gray-300 text-sm">Cross-platform mobile apps that are fast, functional, and beautifully designed.</p>
+      </div>
+
+      <!-- Service Item -->
+      <div class="bg-zinc-900 border border-yellow-500 rounded-xl p-6 shadow-lg hover:scale-105 transition-all duration-300">
+        <h3 class="text-xl font-semibold text-yellow-300 mb-2">Video Editing</h3>
+        <p class="text-gray-300 text-sm">Professional video cuts, motion graphics, and storytelling that captivate.</p>
+      </div>
+
+      <!-- Service Item -->
+      <div class="bg-zinc-900 border border-yellow-500 rounded-xl p-6 shadow-lg hover:scale-105 transition-all duration-300">
+        <h3 class="text-xl font-semibold text-yellow-300 mb-2">Tech Training</h3>
+        <p class="text-gray-300 text-sm">Workshops and mentorship programs to build the next generation of tech leaders.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us Section -->
+<section class="bg-black text-white py-20 px-6 md:px-20">
+  <div class="max-w-6xl mx-auto text-center animate-fade-in-up">
+    <h2 class="text-4xl md:text-5xl font-bold text-yellow-400 mb-12">Why Choose Us</h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 text-center">
+      
+      <!-- Feature Card -->
+      <div class="p-6 bg-zinc-900 rounded-xl border border-yellow-600 hover:scale-105 transition-transform duration-300">
+        <div class="text-yellow-400 text-4xl mb-3">
+          <i class="fas fa-award"></i>
+        </div>
+        <h3 class="text-xl font-semibold mb-1">3+ Years Experience</h3>
+        <p class="text-gray-400 text-sm">Proven track record in delivering digital excellence.</p>
+      </div>
+
+      <!-- Feature Card -->
+      <div class="p-6 bg-zinc-900 rounded-xl border border-yellow-600 hover:scale-105 transition-transform duration-300">
+        <div class="text-yellow-400 text-4xl mb-3">
+          <i class="fas fa-users"></i>
+        </div>
+        <h3 class="text-xl font-semibold mb-1">50+ Clients</h3>
+        <p class="text-gray-400 text-sm">Trusted by businesses and individuals across sectors.</p>
+      </div>
+
+      <!-- Feature Card -->
+      <div class="p-6 bg-zinc-900 rounded-xl border border-yellow-600 hover:scale-105 transition-transform duration-300">
+        <div class="text-yellow-400 text-4xl mb-3">
+          <i class="fas fa-shield-alt"></i>
+        </div>
+        <h3 class="text-xl font-semibold mb-1">Secure & Scalable</h3>
+        <p class="text-gray-400 text-sm">Solutions built for growth, safety, and performance.</p>
+      </div>
+
+      <!-- Feature Card -->
+      <div class="p-6 bg-zinc-900 rounded-xl border border-yellow-600 hover:scale-105 transition-transform duration-300">
+        <div class="text-yellow-400 text-4xl mb-3">
+          <i class="fas fa-chalkboard-teacher"></i>
+        </div>
+        <h3 class="text-xl font-semibold mb-1">Custom Training</h3>
+        <p class="text-gray-400 text-sm">Hands-on tech programs tailored to your needs.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="bg-zinc-950 text-white py-20 px-6 md:px-20">
+  <div class="max-w-6xl mx-auto text-center">
+    <h2 class="text-4xl md:text-5xl font-bold text-yellow-400 mb-12">What Our Clients Say</h2>
+
+    <div class="space-y-10 md:space-y-0 md:grid md:grid-cols-3 gap-10">
+      <!-- Testimonial Card -->
+      <div class="bg-zinc-900 p-6 rounded-xl border border-yellow-600 shadow-md animate-fade-in">
+        <p class="italic text-gray-300 mb-4">"TechKnow transformed our online presence. Their web development team is second to none!"</p>
+        <h4 class="text-yellow-300 font-semibold">— Linda, Startup Founder</h4>
+      </div>
+
+      <!-- Testimonial Card -->
+      <div class="bg-zinc-900 p-6 rounded-xl border border-yellow-600 shadow-md animate-fade-in delay-200">
+        <p class="italic text-gray-300 mb-4">"Their training program helped me transition into a tech career. Thank you TechKnow!"</p>
+        <h4 class="text-yellow-300 font-semibold">— Daniel, Trainee</h4>
+      </div>
+
+      <!-- Testimonial Card -->
+      <div class="bg-zinc-900 p-6 rounded-xl border border-yellow-600 shadow-md animate-fade-in delay-400">
+        <p class="italic text-gray-300 mb-4">"We needed secure and scalable solutions fast — TechKnow delivered beyond expectations."</p>
+        <h4 class="text-yellow-300 font-semibold">— Amina, Business Owner</h4>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Call to Action Section -->
+<section class="bg-black text-center py-20 px-6">
+  <h2 class="text-3xl md:text-4xl font-bold text-yellow-400 mb-6">Ready to start your digital journey?</h2>
+  <p class="text-gray-300 mb-8 text-lg">Let’s work together to bring your vision to life with innovative tech solutions.</p>
+  <a href="contact.html" class="bg-yellow-500 hover:bg-yellow-400 text-black font-semibold px-8 py-3 rounded-lg shadow-md transition duration-300">
+    Get in Touch
+  </a>
+</section>
+
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/+237680312275" target="_blank" class="fixed bottom-6 left-6 bg-green-500 text-white px-4 py-3 rounded-full shadow-lg text-sm hover:bg-green-600 z-50">
+  💬 Chat on WhatsApp
+</a>
+
+<footer class="bg-zinc-950 text-gray-300 py-10 px-6 md:px-20 border-t border-yellow-600">
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+
+    <!-- About -->
+    <div>
+      <h3 class="text-yellow-400 text-xl font-semibold mb-4">TechKnow</h3>
+      <p class="text-sm leading-relaxed">
+        Empowering Africa with scalable digital solutions—from websites to mobile apps, design to training.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h4 class="text-yellow-400 font-semibold mb-4">Quick Links</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="index.html" class="hover:text-yellow-300 transition">Home</a></li>
+        <li><a href="about.html" class="hover:text-yellow-300 transition">About</a></li>
+        <li><a href="services.html" class="hover:text-yellow-300 transition">Services</a></li>
+		<li><a href="portfolio.html" class="hover:text-yellow-400">Portfolio</a></li>
+        <li><a href="contact.html" class="hover:text-yellow-300 transition">Contact</a></li>
+		<li><a href="reviews.html" class="hover:text-yellow-400">Reviews</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div>
+      <h4 class="text-yellow-400 font-semibold mb-4">Contact Us</h4>
+      <ul class="text-sm space-y-2">
+        <li>Email: <a href="mailto:techknow237@gmail.com" class="text-yellow-300 hover:underline">techknow237@gmail.com</a></li>
+        <li>WhatsApp: <a href="https://wa.me/237680312275" class="text-yellow-300 hover:underline" target="_blank">+237 680 312 275</a></li>
+        <li>
+          <div class="flex space-x-4 mt-2">
+            <a href="index.html" class="hover:text-yellow-300"><i class="fab fa-facebook-f"></i></a>
+            <a href="index.html" class="hover:text-yellow-300"><i class="fab fa-twitter"></i></a>
+            <a href="index.html" class="hover:text-yellow-300"><i class="fab fa-linkedin-in"></i></a>
+            <a href="index.html" class="hover:text-yellow-300"><i class="fab fa-instagram"></i></a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="mt-10 text-center text-sm text-gray-500 border-t border-zinc-800 pt-4">
+    &copy; 2025 TechKnow. All rights reserved.
+  </div>
+</footer>
+
+
+<!-- Simple CSS Animations -->
+<style>
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .animate-fade-in {
+    animation: fadeIn 1s ease forwards;
+  }
+  .delay-200 { animation-delay: 0.2s; }
+  .delay-400 { animation-delay: 0.4s; }
+</style>
+
+
+<!-- Fade In Animation -->
+<style>
+  @keyframes fade-in-up {
+    0% { opacity: 0; transform: translateY(30px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  .animate-fade-in-up {
+    animation: fade-in-up 1s ease-out forwards;
+  }
+</style>
+
+
+<!-- Font Awesome CDN (include in <head> if not already present) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+<!-- Animation Styles -->
+
+
+
+<!-- Animation Styles -->
+
+
+
+<!-- Typewriter Script -->
+<script>
+  const phrases = [
+    'const mission = "Empowering businesses through tech";',
+    'let vision = "Transforming Africa with digital innovation";'
+  ];
+  let i = 0, j = 0, current = [], isDeleting = false, isEnd = false;
+
+  function loopTypewriter() {
+    const el = document.getElementById("typewriter");
+    isEnd = false;
+    el.textContent = current.join("");
+
+    if (i < phrases.length) {
+      if (!isDeleting && j <= phrases[i].length) {
+        current.push(phrases[i][j]);
+        j++;
+      }
+
+      if (isDeleting && j >= 0) {
+        current.pop();
+        j--;
+      }
+
+      if (j === phrases[i].length) {
+        isEnd = true;
+        isDeleting = true;
+      }
+
+      if (isDeleting && j === 0) {
+        current = [];
+        isDeleting = false;
+        i++;
+        if (i === phrases.length) i = 0;
+      }
+    }
+
+    const typingSpeed = isEnd ? 1500 : isDeleting ? 40 : 100;
+    setTimeout(loopTypewriter, typingSpeed);
+  }
+
+  document.addEventListener("DOMContentLoaded", loopTypewriter);
+</script>
+
+<!-- Fade Animation Styles -->
+
+
+
+<!-- Include before </body> -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const closeMenu = document.getElementById('closeMenu');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.remove('hidden');
+      mobileMenu.classList.add('slide-in');
+    });
+
+    closeMenu.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+  </script>
+  
+  <!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/6884b466e7e6321928ba91e1/1j1361cuh';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+</body>
+</html>
